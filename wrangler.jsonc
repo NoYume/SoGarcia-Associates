@@ -1,7 +1,7 @@
 {
   "name": "sogarcia",
   "compatibility_date": "2026-11-27",
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": true,
   "routes": [
     { "pattern": "www.sogarcia.com", "custom_domain": true },
